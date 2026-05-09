@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pydantic
+python-jose[cryptography]
+bcrypt
+python-multipart
+psycopg2-binary
